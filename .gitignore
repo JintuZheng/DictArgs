@@ -1,0 +1,7 @@
+submit_pypi.bat
+submit_github.bat
+memo.txt
+__pycache__/
+*.py[cod]
+*$py.class
+dictargs.egg-info/

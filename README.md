@@ -1,4 +1,4 @@
-# DictArgs: Simple Args Wraper for Any Python Scripts
+# DictArgs: Simple Args Wrapper for Any Python Scripts
 Only a dict to wrap your script args.
 
 Additionally, it support blender-python runtime and `blender-factory-engine` (a batch blender python scripts lanucher)

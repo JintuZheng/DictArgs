@@ -2,11 +2,12 @@
 
 Only a dict to wrap your script args\.
 
-Additionally, it supports Blender\-Python runtime and `blender\-factory\-engine` \(a batch Blender Python scripts launcher\)\.
+Additionally, it supports Blender-Python runtime and `blender-factory-engine` \(a batch Blender Python scripts launcher\)\.
 
 ## A\. Install
 
 ```Plain Text
+# Or `pip install dictargs`
 python setup.py install
 ```
 
